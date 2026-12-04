@@ -1,10 +1,10 @@
 export const colors = {
-  primary: '#2563eb',
-  secondary: '#16a34a',
-  background: '#11161d',
-  cardBackground: '#1c252f',
-  inputBackground: '#303a46',
+  primary: '#1452d8',
+  secondary: '#52db85',
+  background: '#9ee7db',
+  cardBackground: '#08a78c',
+  inputBackground: '#144349',
   text: '#ffffff',
-  textSecondary: '#94a3b8',
+  textSecondary: '#2d66b4',
   disabled: '#303a46',
 };
